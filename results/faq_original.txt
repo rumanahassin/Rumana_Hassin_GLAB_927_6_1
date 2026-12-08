@@ -1,0 +1,85 @@
+
+GLAB 927.6.1 - LangChain Customer Support Application
+Author: Rumana Hassin
+Experiment: Original FAQ Implementation
+Execution Date: December 6, 2026
+
+============================================================
+EXPERIMENTAL CONFIGURATION
+============================================================
+
+Python Version: 3.13.17
+LangChain Version: 1.5.0
+LangChain Core Version: 1.8.0
+LangChain-Groq Version: 1.1.3
+Model: openai/gpt-oss-20b
+Temperature: 0
+Original Git Commit: 6e9c537
+Baseline Git Tag: glab-927-6-1-original
+
+============================================================
+TEST SCENARIO
+============================================================
+
+Test ID: FAQ-01
+Scenario: Business hours
+Authoritative Company Information: Not provided
+LLM Chain Invocations: 1
+
+============================================================
+ACTUAL EXPERIMENTAL OUTPUT
+============================================================
+
+Customer Question: What are your business hours?
+
+AI Customer Support Response:
+I’m sorry, but I don’t have the business hours on hand. I recommend reaching out to the business directly—either via their website, phone number, or customer service line—to get the most accurate and up‑to‑date information.
+
+============================================================
+EXPERIMENTAL EVALUATION
+============================================================
+
+Execution Status: PASS
+API Authentication: PASS
+Model Availability: PASS
+Professional Communication: PASS
+Avoidance of Fabricated Business Hours: PASS
+Missing Information Handling: PASS
+Provides Requested Business Hours: FAIL
+Reusable FAQ Prompt Chain: FAIL
+Authoritative Company Information: FAIL
+
+============================================================
+CRITICAL ANALYSIS
+============================================================
+
+The original application successfully generated a polite
+and professional response without inventing business hours.
+
+However, the application did not provide authoritative
+company information to the language model. Consequently,
+the model could not answer the customer's question directly.
+
+The implementation also relied on a hardcoded customer
+question and did not provide a reusable FAQ prompt chain.
+
+The response demonstrates that preventing hallucinations
+does not necessarily ensure customer satisfaction or
+functional completeness.
+
+The improved implementation will address these limitations
+by introducing authoritative company information, a reusable
+LangChain prompt chain, and multiple customer questions.
+
+============================================================
+EXPERIMENTAL LIMITATIONS
+============================================================
+
+- Only one FAQ scenario was executed.
+- Execution time was not measured.
+- Token consumption was not recorded.
+- Response consistency across repeated runs was not tested.
+- Temperature 0 does not guarantee deterministic LLM output.
+
+The experimental response above was captured from an actual
+execution of the original application.

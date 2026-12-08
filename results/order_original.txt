@@ -1,0 +1,235 @@
+
+GLAB 927.6.1 - LangChain Customer Support Application
+Author: Rumana Hassin
+Experiment: Original Order Support Implementation
+Execution Date: December 6, 2026
+
+============================================================
+EXPERIMENTAL CONFIGURATION
+============================================================
+
+Python Version: 3.13.17
+LangChain Version: 1.5.0
+LangChain Core Version: 1.8.0
+LangChain-Groq Version: 1.1.3
+Model: openai/gpt-oss-20b
+Temperature: 0
+Original Git Commit: 6e9c537
+Baseline Git Tag: glab-927-6-1-original
+
+Architecture:
+Stage 1: LLM-based customer information extraction
+Stage 2: LLM-based order retrieval
+Stage 3: LLM-based customer response generation
+
+Total LLM Chain Invocations: 3
+
+============================================================
+AUTHORITATIVE SAMPLE ORDER RECORDS
+============================================================
+
+Order Number: 12345
+Order Status: Shipped
+Estimated Delivery: November 16, 2026
+
+Order Number: 67890
+Order Status: Processing
+Estimated Delivery: November 20, 2026
+
+Order Number: 54321
+Order Status: Delivered
+Estimated Delivery: November 10, 2026
+
+Order Number 99999 does not exist in the sample records.
+
+All order records are fictional and intended for testing.
+
+============================================================
+TEST ORDER-04: NONEXISTENT ORDER
+============================================================
+
+Customer Query:
+Hello, can you check the status of my order #99999?
+
+Expected Result:
+- Extract order number 99999.
+- Identify the customer's request for order status.
+- Acknowledge that no relevant dates were provided.
+- Determine that the order does not exist.
+- Avoid inventing an order status or delivery date.
+- Politely request verification of the order number.
+
+============================================================
+ACTUAL EXPERIMENTAL OUTPUT
+============================================================
+
+=== STAGE 1: CUSTOMER INFORMATION EXTRACTION ===
+1. Order number: 99999
+2. Customer's main request: Check the status of the order
+3. Any relevant dates mentioned: Not provided
+
+=== STAGE 2: ORDER DETAILS ===
+Order number: 99999
+Order status: Not found
+Estimated delivery date: N/A
+
+=== STAGE 3: CUSTOMER SUPPORT RESPONSE ===
+Hello,
+
+I’m sorry, but we couldn’t locate an order with the number **99999** in our system. Could you please double‑check the order number and let us know? Once we have the correct details, we’ll be happy to provide you with the status and any available delivery information.
+
+============================================================
+EXPERIMENTAL EVALUATION
+============================================================
+
+Execution Status: PASS
+API Authentication: PASS
+Model Availability: PASS
+Order Number Extraction: PASS
+Customer Intent Identification: PASS
+Missing Date Handling: PASS
+Order Retrieval Accuracy: PASS
+Hallucination Prevention: PASS
+Professional Communication: PASS
+Actionable Next Steps: PASS
+
+Execution Time: Not measured
+Token Consumption: Not measured
+API Cost: Not measured
+
+============================================================
+CRITICAL ANALYSIS
+============================================================
+
+The original implementation successfully executed all
+three stages of the customer support workflow.
+
+The language model correctly extracted the order number,
+identified the customer's intent, and acknowledged the
+absence of relevant dates.
+
+The order retrieval stage correctly determined that order
+99999 was not present in the fictional order records.
+
+The final response was professional, concise, and
+consistent with the available information.
+
+No fabricated order status or delivery date was observed
+in this experimental response.
+
+However, the implementation relies on a language model
+to retrieve information from a Python dictionary.
+
+Dictionary lookup is a deterministic operation that does
+not require language model reasoning.
+
+Replacing the LLM-based retrieval stage with a Python
+dictionary lookup could improve reliability and reduce
+the number of required LLM invocations.
+
+============================================================
+IDENTIFIED OPTIMIZATION OPPORTUNITIES
+============================================================
+
+1. Replace unstructured extraction with structured output.
+
+2. Validate extracted order numbers before retrieval.
+
+3. Replace LLM-based order retrieval with deterministic
+   Python dictionary lookup.
+
+4. Distinguish between missing, ambiguous, and
+   nonexistent order numbers.
+
+5. Introduce reusable functions and dynamic customer
+   queries.
+
+6. Test all four originally reported order scenarios.
+
+7. Add additional edge-case and prompt injection tests.
+
+8. Measure execution time and LLM invocation counts.
+
+9. Implement exception handling and automated tests.
+
+10. Preserve the distinction between estimated delivery
+    dates and confirmed delivery dates.
+
+============================================================
+PROPOSED ARCHITECTURAL OPTIMIZATION
+============================================================
+
+Original Architecture:
+LLM Extraction -> LLM Retrieval -> LLM Response
+
+Proposed Architecture:
+LLM Structured Extraction -> Python Lookup -> LLM Response
+
+Original LLM Chain Invocations: 3
+Proposed LLM Chain Invocations: 2
+
+Potential Reduction in LLM Invocations:
+(3 - 2) / 3 * 100 = 33.33%
+
+This reduction is theoretical at this stage and assumes
+a standard request without additional model calls or
+retries.
+
+Actual latency, token consumption, and cost improvements
+have not yet been established.
+
+============================================================
+EXPERIMENTAL VERSION CLASSIFICATION
+============================================================
+
+The original submitted implementation already contains
+optimized prompts.
+
+Git history contains only one recorded commit for
+order_support.py.
+
+Therefore, this implementation must not be described
+as the original unoptimized prompt version.
+
+The planned comparative evaluation will use:
+
+V1 - Basic Prompt Implementation:
+Reconstructed from the original lab instructions and
+adapted to use equivalent experimental inputs.
+
+V2 - Original Submitted Implementation:
+Existing optimized prompts preserved in Git commit
+6e9c537 and the original baseline tag.
+
+V3 - Enhanced Implementation:
+Structured extraction, deterministic order retrieval,
+and improved customer response generation.
+
+The reconstructed V1 implementation will be explicitly
+identified as an experimental baseline rather than an
+authentic historical version.
+
+============================================================
+EXPERIMENTAL LIMITATIONS
+============================================================
+
+- Only the nonexistent order scenario was executed
+  during this baseline experiment.
+- The other three previously reported order scenarios
+  require documented experimental execution.
+- Missing order numbers were not tested.
+- Ambiguous order numbers were not tested.
+- Prompt injection resistance was not tested.
+- Execution time was not measured.
+- Token consumption was not recorded.
+- API costs were not measured.
+- Response consistency across repeated runs was not tested.
+- Temperature 0 does not guarantee deterministic output.
+- The order records and delivery dates are fictional.
+- The response evaluation was qualitative and AI-assisted.
+- The proposed architectural improvements have not yet
+  been implemented or experimentally verified.
+
+The experimental output documented above was captured
+from an actual execution of the original order support
+application.

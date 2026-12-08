@@ -1,0 +1,41 @@
+test_invalid_order_numbers_type (test_order_support.TestCustomerInformationSchema.test_invalid_order_numbers_type) ... ok
+test_missing_information (test_order_support.TestCustomerInformationSchema.test_missing_information) ... ok
+test_missing_required_schema_field (test_order_support.TestCustomerInformationSchema.test_missing_required_schema_field) ... ok
+test_multiple_order_numbers (test_order_support.TestCustomerInformationSchema.test_multiple_order_numbers) ... ok
+test_valid_structured_information (test_order_support.TestCustomerInformationSchema.test_valid_structured_information) ... ok
+test_ambiguous_order_workflow (test_order_support.TestEnhancedWorkflow.test_ambiguous_order_workflow) ... ok
+test_authoritative_data_passed_to_response (test_order_support.TestEnhancedWorkflow.test_authoritative_data_passed_to_response) ... ok
+test_extraction_omission_workflow (test_order_support.TestEnhancedWorkflow.test_extraction_omission_workflow) ... ok
+test_missing_order_workflow (test_order_support.TestEnhancedWorkflow.test_missing_order_workflow) ... ok
+test_nonexistent_order_workflow (test_order_support.TestEnhancedWorkflow.test_nonexistent_order_workflow) ... ok
+test_successful_order_workflow (test_order_support.TestEnhancedWorkflow.test_successful_order_workflow) ... ok
+test_workflow_timing_information (test_order_support.TestEnhancedWorkflow.test_workflow_timing_information) ... ok
+test_empty_baseline_order_query (test_order_support.TestInputValidation.test_empty_baseline_order_query) ... ok
+test_empty_enhanced_order_query (test_order_support.TestInputValidation.test_empty_enhanced_order_query) ... ok
+test_empty_faq_question (test_order_support.TestInputValidation.test_empty_faq_question) ... ok
+test_invalid_baseline_version (test_order_support.TestInputValidation.test_invalid_baseline_version) ... ok
+test_whitespace_enhanced_order_query (test_order_support.TestInputValidation.test_whitespace_enhanced_order_query) ... ok
+test_whitespace_faq_question (test_order_support.TestInputValidation.test_whitespace_faq_question) ... ok
+test_duplicate_identifiers (test_order_support.TestOrderNumberValidation.test_duplicate_identifiers) ... ok
+test_fabricated_identifier (test_order_support.TestOrderNumberValidation.test_fabricated_identifier) ... ok
+test_invalid_identifier_format (test_order_support.TestOrderNumberValidation.test_invalid_identifier_format) ... ok
+test_missing_identifier (test_order_support.TestOrderNumberValidation.test_missing_identifier) ... ok
+test_mixed_valid_and_invalid_identifiers (test_order_support.TestOrderNumberValidation.test_mixed_valid_and_invalid_identifiers) ... ok
+test_multiple_identifiers (test_order_support.TestOrderNumberValidation.test_multiple_identifiers) ... ok
+test_partial_identifier_match (test_order_support.TestOrderNumberValidation.test_partial_identifier_match) ... ok
+test_recover_complete_extraction_omission (test_order_support.TestOrderNumberValidation.test_recover_complete_extraction_omission) ... ok
+test_recover_omitted_identifier (test_order_support.TestOrderNumberValidation.test_recover_omitted_identifier) ... ok
+test_repeated_explicit_identifier (test_order_support.TestOrderNumberValidation.test_repeated_explicit_identifier) ... ok
+test_unmarked_zip_code_not_recovered (test_order_support.TestOrderNumberValidation.test_unmarked_zip_code_not_recovered) ... ok
+test_valid_identifier (test_order_support.TestOrderNumberValidation.test_valid_identifier) ... ok
+test_ambiguous_order_numbers (test_order_support.TestOrderRetrieval.test_ambiguous_order_numbers) ... ok
+test_delivered_order (test_order_support.TestOrderRetrieval.test_delivered_order) ... ok
+test_missing_order_number (test_order_support.TestOrderRetrieval.test_missing_order_number) ... ok
+test_nonexistent_order (test_order_support.TestOrderRetrieval.test_nonexistent_order) ... ok
+test_processing_order (test_order_support.TestOrderRetrieval.test_processing_order) ... ok
+test_shipped_order (test_order_support.TestOrderRetrieval.test_shipped_order) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.005s
+
+OK

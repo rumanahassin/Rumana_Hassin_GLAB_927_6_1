@@ -1,7 +1,8 @@
+
 [project]
 name = "glab-927-6-1"
 version = "0.1.0"
-description = "Add your description here"
+description = "AI-powered NovaMart customer support application using LangChain, structured information extraction, deterministic order retrieval, and comparative prompt evaluation."
 readme = "README.md"
 authors = [
     { name = "Rumana Hassin", email = "311945819+rumanahassin@users.noreply.github.com" }
@@ -9,12 +10,17 @@ authors = [
 requires-python = ">=3.13"
 dependencies = [
     "langchain>=1.5.0",
+    "langchain-core>=1.8.0",
     "langchain-groq>=1.1.3",
+    "pydantic>=2.14.3",
     "python-dotenv>=1.2.4",
 ]
 
 [project.scripts]
 glab-927-6-1 = "glab_927_6_1:main"
+customer-support = "glab_927_6_1.customer_support:main"
+order-support = "glab_927_6_1.order_support:main"
+order-evaluation = "glab_927_6_1.evaluation:main"
 
 [build-system]
 requires = ["uv_build>=0.13.7,<0.14.0"]
